@@ -1,0 +1,12 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "avraam.quickterm",
+	"version": "0.1.0",
+	"title": "Quick Terminal",
+	"description": "A workspace-level terminal app: open a terminal from anywhere without starting a session first.",
+	"facets": {
+		"server": "server.ts",
+		"web": "web.tsx"
+	},
+	"requires": ["pi.home", "pi.coding"]
+}
