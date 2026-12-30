@@ -1,0 +1,12 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "avraam.workterm",
+	"version": "0.1.0",
+	"title": "Workspace Terminal",
+	"description": "First-class multi-terminal workspace app. Open, name and manage persistent terminals from anywhere — no session or agent required.",
+	"facets": {
+		"server": "server.ts",
+		"web": "web.tsx"
+	},
+	"requires": ["pi.home", "pi.coding"]
+}
